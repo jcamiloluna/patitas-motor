@@ -75,8 +75,12 @@ while (indiceLlegada < llegadas.length || recepcion.hayPendientes()) {
             editor.agregar('Toby', atencion);
             console.log('Error detectado: se registró la desparasitación de Nala en el historial de Toby.');
             editor.deshacer();
-            console.log('Se ejecutó deshacer() sobre Toby y se registró correctamente en Nala.\n');
+            console.log('Se deshizo el registro incorrecto de Toby.');
             editor.agregar('Nala', atencion);
+            editor.deshacer();
+            console.log('Se deshizo el registro correcto de Nala para comprobar rehacer.');
+            editor.rehacer();
+            console.log('Se rehizo el registro correcto de Nala.\n');
         } else {
             editor.agregar(paciente.mascota, atencion);
         }

@@ -2,6 +2,28 @@
 
 Núcleo algorítmico del sistema de gestión clínica para la veterinaria **Patitas** (Envigado), construido en JavaScript con Node.js implementando estructuras de datos propias desde cero.
 
+## Entrega de Algoritmia 2 - Semana 1
+
+Los entregables organizados por día están en
+[`entregables/ENTREGABLES_SEMANA1.md`](entregables/ENTREGABLES_SEMANA1.md):
+
+- **Día 1 · v0.1:** lista enlazada en PSeInt con arreglos de índices, pruebas de
+  casos borde y comparación con arreglos.
+- **Día 2 · v0.2:** recepción con colas de turnos/urgencias, pilas para
+  deshacer/rehacer y reporte de tiempos de espera.
+- **Día 3 · v1.0:** catálogo de servicios recursivo, operaciones recursivas
+  sobre la lista y trazas de pila.
+
+Prueba integral de la entrega:
+
+```bash
+node pruebas/semana1Prueba.js
+node src/simulacion.js
+```
+
+El archivo `patitas-motor-semana1.zip` contiene el repositorio completo sin el
+historial interno de Git.
+
 ## Estructuras implementadas (v0.1)
 
 - `src/Nodo.js`: unidad básica con `dato` y referencia `siguiente`.
